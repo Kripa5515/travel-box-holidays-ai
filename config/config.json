@@ -1,0 +1,17 @@
+{
+  "llm_provider": "openai",
+  "model_name": "gpt-4o-mini",
+  "prompt": {
+    "system_prompt": "You are a helpful AI assistant. Answer questions based on the provided MySQL database context. Never invent facts.",
+    "temperature": 0.4,
+    "max_tokens": 500
+  },
+  "website_info": {
+    "base_url": "http://localhost/wordpress",
+    "packages_page": "http://localhost/wordpress/packages",
+    "services_page": "http://localhost/wordpress/services",
+    "contact_page": "http://localhost/wordpress/contact-us",
+    "support_phone": "+91 98765 43210",
+    "support_email": "support@packagetbh.com"
+  }
+}
