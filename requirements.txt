@@ -1,0 +1,32 @@
+# --- OpenAI & AI Modules ---
+openai>=1.0.0
+tiktoken==0.6.0
+
+# --- Database Connectors ---
+mysql-connector-python==8.3.0
+
+# --- Environment Configuration ---
+python-dotenv==1.0.1
+
+# --- LangChain Compatibility Versions ---
+langchain==0.1.20
+langchain-core==0.1.53
+langchain-community==0.0.38
+langchain-openai==0.0.8
+langchain-text-splitters==0.0.2
+
+# --- LangGraph ---
+langgraph==0.0.40
+
+# --- Google Gemini ---
+google-generativeai==0.4.1
+langchain-google-genai==0.0.11
+
+# --- PDF Processing & Vector Database ---
+pypdf==4.2.0
+faiss-cpu==1.8.0.post1
+
+
+# --- Streamlit Frontend & HTTP Requests ---
+streamlit
+requests
